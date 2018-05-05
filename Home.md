@@ -36,9 +36,12 @@ info:    Forever stopped process:
 ```
 
 ## (옵션) 세미풀 로그확인
-자동로그파일명확인 `파일명.log` 경로 및 파일명 확인
+자동로그파일명확인 
 ```
 $ forever list
+```
+
+다음과같이 출력된다. `파일명.log` 경로 및 파일명 확인
 ```js
 info:    Forever processes running
 data:        uid  command                                         script  forever pid   id logfile                       uptime      
