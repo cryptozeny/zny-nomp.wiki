@@ -15,11 +15,24 @@ http://149.28.30.155:8080/
 세미풀 시작
 $ cd ~/zny-nomp/ && forever start init.js
 ```
+다음과같이 시작됨
+```js
+warn:    --minUptime not set. Defaulting to: 1000ms
+warn:    --spinSleepTime not set. Your script will exit if it does not stay up for at least 1000ms
+info:    Forever processing file: init.js
+```
 
 ## 종료하기
 ```bash
 세미풀 종료
 $ cd ~/zny-nomp/ && forever stop init.js
+```
+
+다음과같이 종료됨
+```js
+info:    Forever stopped process:
+    uid  command                                         script  forever pid   id logfile                       uptime       
+[0] HxZb /home/share/.nvm/versions/node/v8.11.1/bin/node init.js 20285   20291    /home/share/.forever/HxZb.log 0:0:0:17.789
 ```
 
 ## (옵션) 비트제니 데몬 시작 및 종료: 안해도됨
