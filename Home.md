@@ -35,6 +35,21 @@ info:    Forever stopped process:
 [0] HxZb /home/share/.nvm/versions/node/v8.11.1/bin/node init.js 20285   20291    /home/share/.forever/HxZb.log 0:0:0:17.789
 ```
 
+## (옵션) 세미풀 로그확인
+자동로그파일명확인
+```
+$ forever list
+```js
+info:    Forever processes running
+data:        uid  command                                         script  forever pid   id logfile                       uptime      
+data:    [0] KhYF /home/share/.nvm/versions/node/v8.11.1/bin/node init.js 20425   20431    /home/share/.forever/파일명.log 0:0:9:25.41
+```
+
+로그출력
+```bash
+$ tail -f /home/share/.forever/파일명.log
+```
+
 ## (옵션) 비트제니 데몬 시작 및 종료: 안해도됨
 ```
 비트제니데몬시작 (시간좀 걸림)
