@@ -36,7 +36,7 @@ info:    Forever stopped process:
 ```
 
 ## (옵션) 세미풀 로그확인
-자동로그파일명확인
+자동로그파일명확인 `파일명.log` 경로 및 파일명 확인
 ```
 $ forever list
 ```js
@@ -45,7 +45,7 @@ data:        uid  command                                         script  foreve
 data:    [0] KhYF /home/share/.nvm/versions/node/v8.11.1/bin/node init.js 20425   20431    /home/share/.forever/파일명.log 0:0:9:25.41
 ```
 
-로그출력
+로그출력: 상황종료는 `Ctrl+C`로 안전하게 탈출가능
 ```bash
 $ tail -f /home/share/.forever/파일명.log
 ```
